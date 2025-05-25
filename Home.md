@@ -1,4 +1,10 @@
-Welcome to the CadastrodeFuncionarios wiki!
+ARQUITETURA HIBRIDA COM INTEGRAÇÃO DE SISTEMAS
+
+
+![Captura de tela 2025-05-24 222006](https://github.com/user-attachments/assets/88fa93bc-902c-4401-8176-341d5e3c9290)
+
+
+
 
 Aplicalção CRUD, conceito aplicado MVC (Model, View, Controller) 
 Diagrama do projeto:
