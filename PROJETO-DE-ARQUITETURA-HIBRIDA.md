@@ -7,6 +7,7 @@ ARQUITETURA HIBRIDA COM INTEGRAÇÃO DE SISTEMAS
 
 
 
+Antes o projeto consistia em ser apenas uma aplicação monolitica em (MVC), a aplicação monolitica foi escalada e o projeto se tornou um projeto de arquitetura Hibrida
 
 Aplicalção CRUD, conceito aplicado MVC (Model, View, Controller) 
 Diagrama do projeto:
