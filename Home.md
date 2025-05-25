@@ -1,4 +1,5 @@
 ARQUITETURA HIBRIDA COM INTEGRAÇÃO DE SISTEMAS
+- O projeto começou como uma aplicação monolitica ao longo do tempo a maturidade do projeto foi evoluindo, aplicando conceitos de modularidade e escalabilidade arquiretural. 
 
 
 ![Captura de tela 2025-05-24 222006](https://github.com/user-attachments/assets/88fa93bc-902c-4401-8176-341d5e3c9290)
